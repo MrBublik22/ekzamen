@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Контакты и заказ — «Зелёный Луг»</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Перейти к содержанию</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <img src="https://img.freepik.com/free-vector/hand-drawn-farmers-market-logo_23-2149329269.jpg?semt=ais_hybrid&w=740&q=80" alt="Логотип фермерского хозяйства «Зелёный Луг»" />
+          <span class="brand-title">
+            <strong>Зелёный Луг</strong>
+            <span>фермерская продукция и заказы</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="Основное меню">
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="products.html">Продукция</a></li>
+            <li><a href="prices.html">Наборы и цены</a></li>
+            <li><a href="about.html">О хозяйстве</a></li>
+            <li><a href="contacts.html" aria-current="page">Контакты</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="content">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <h1>Связаться с нами и оформить заказ</h1>
+            <p>
+              Заполните форму: мы ответим на e‑mail и уточним детали. Если вы заказываете набор, укажите желаемый
+              вариант и адрес доставки в сообщении.
+            </p>
+            <div class="hero-actions">
+              <a class="btn" href="prices.html">Выбрать набор</a>
+              <a class="btn" href="products.html">Посмотреть ассортимент</a>
+            </div>
+          </div>
+          <figure class="hero-figure">
+            <img src="https://i.pinimg.com/736x/7e/af/df/7eafdf4e85298cacede0632983e72fed.jpg" alt="Схема: условная карта с точкой расположения фермы" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2>Контактная информация</h2>
+          <div class="cards">
+            <article class="card">
+              <h3>Телефон</h3>
+              <p class="muted">
+                +7 (995) 335 38 52<br />
+                <span>Звонки: 10:00–20:00</span>
+              </p>
+            </article>
+            <article class="card">
+              <h3>E‑mail</h3>
+              <p class="muted">
+                danil47147147@gmail.com<br />
+                <span>Ответ обычно в течение дня</span>
+              </p>
+            </article>
+            <article class="card">
+              <h3>Самовывоз</h3>
+              <p class="muted">
+                По предварительной договорённости.<br />
+                <span>Упакуем заказ к вашему времени</span>
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-label="Форма обратной связи">
+        <div class="container">
+          <h2>Написать сообщение</h2>
+          <p class="muted">
+            Обязательные поля: имя, e‑mail и сообщение. Выпадающий список нужен, чтобы мы быстрее поняли цель обращения.
+          </p>
+
+          <article class="card">
+            <form class="form" action="#" method="post">
+              <div class="field">
+                <label for="name">Имя</label>
+                <input id="name" name="name" type="text" placeholder="Например: Мария" required />
+              </div>
+
+              <div class="field">
+                <label for="email">E‑mail</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  placeholder="Например: maria@mail.ru"
+                  required
+                />
+              </div>
+
+              <div class="field">
+                <label for="topic">Тема обращения</label>
+                <select id="topic" name="topic" required>
+                  <option value="" selected disabled>Выберите тему</option>
+                  <option value="order">Заказ продукции</option>
+                  <option value="delivery">Доставка и время</option>
+                  <option value="tour">Экскурсия по хозяйству</option>
+                  <option value="other">Другое</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="message">Сообщение</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="Напишите: что хотите заказать, адрес/район, удобное время. Если это вопрос — опишите ситуацию."
+                  required
+                ></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button class="btn primary" type="submit">Отправить</button>
+                <span class="hint">Учебная форма: отправка не сохраняет данные на сервер.</span>
+              </div>
+            </form>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <small>© 2026 «Зелёный Луг». Спасибо за интерес к фермерским продуктам.</small>
+        <div class="footer-links" aria-label="Ссылки в подвале">
+          <a href="index.html">Главная</a>
+          <a href="products.html">Продукция</a>
+          <a href="prices.html">Цены</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+
